@@ -8,8 +8,8 @@ offset = 0x8000
 file = ".pio/build/esp32-c3-devkitm-1/partitions.bin"
 
 [[flash]]
-offset = 0x290000
-file = '.pio/build/esp32-c3-devkitm-1/littlefs.bin'
+offset = 0x200000
+file = ".pio/build/esp32-c3-devkitm-1/littlefs.bin"
 
 [[net.forward]]
 from = 'localhost:8180'
